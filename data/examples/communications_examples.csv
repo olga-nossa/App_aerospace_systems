@@ -1,0 +1,4 @@
+case,description,value,unit
+4k_raw_rate,"3840x2160, 30 fps, 24 bpp",5971968000,bit/s
+4k_compression_to_6mbps,"Compression ratio for 6 Mbps target",995.328,dimensionless
+geo_distance,"Typical GEO link distance",40000000,m
